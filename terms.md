@@ -15,7 +15,7 @@ AI Lip Reader uses artificial intelligence to guess what a person says in a vide
 
 ## 2. Results are AI guesses
 
-- Lip reading is hard, even for people. Results are **best guesses** and may be incomplete or wrong; words that look alike on the lips are often confused.
+- Results are **best guesses** and may be incomplete or wrong.
 - Results come with a confidence level, but even "high confidence" results can be wrong. Translations can add their own mistakes.
 - **Do not rely on results for legal, medical, safety, employment or other important decisions**, or present them as a certain record of what someone said.
 - The app is provided "as is", without any guarantee that it will be accurate, available or fit for a particular purpose.
@@ -28,13 +28,13 @@ You may only upload videos that you have the right to use. You must not use the 
 - process videos in a way that breaks privacy, surveillance, recording or data-protection laws where you or the people in the video live;
 - process videos of children without the permission of their parent or guardian;
 - upload illegal content or content that infringes someone else's rights;
-- reverse engineer, overload, scrape or try to get around the app's limits or security.
+- copy, reverse engineer, overload or scrape the app or its service, or try to get around its limits or security.
 
 You are responsible for the videos you upload and for how you use the results. We may suspend access if we believe the app is being misused.
 
 ## 4. Your content
 
-You keep all rights to your videos and readings. You give us permission to process them only to provide the app's features, as described in our [Privacy Policy](../privacy/). Videos are deleted right after they have been read.
+You keep all rights to your videos and readings. You give us permission to process them only to provide the app's features, as described in our [Privacy Policy](../privacy/). Videos are deleted after processing.
 
 ## 5. Free video and subscriptions
 
@@ -44,7 +44,7 @@ You keep all rights to your videos and readings. You give us permission to proce
 - You can manage or cancel your subscription in your Apple ID settings (Settings → your name → Subscriptions). Cancelling stops future renewals; the current period stays active until it ends.
 - Any unused part of a free trial ends when you buy a subscription.
 - Refunds are handled by Apple under its policies.
-- **Fair use:** Pro allows up to 30 videos per day, so the service stays fast for everyone.
+- **Fair use:** Pro has a daily fair-use limit so the service stays fast for everyone.
 - Prices may change; we'll tell you before a change affects your subscription, as required by Apple.
 
 ## 6. Availability and changes
@@ -61,4 +61,4 @@ You can stop using the app at any time and delete your data in **Settings → De
 
 ## 9. Contact
 
-Questions about these Terms: support@kirpientertainment.com
+support@kirpientertainment.com
