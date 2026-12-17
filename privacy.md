@@ -41,7 +41,7 @@ AI Lip Reader ("we", "our", or "the app") is operated by Kirpi Entertainment. Th
 We share data only with service providers that help us run the app, and only as needed for that:
 
 - **Cloud hosting and storage provider** — stores your readings and processes videos. Data is stored and processed in the United States.
-- **AI text-processing provider** — receives only the text of your readings (never videos, images or sound) to improve and translate the results. It does not use this data to train its models.
+- **OpenAI** (AI text processing) — receives only the text of your readings (never videos, images or sound) to improve and translate the results. It does not use this data to train its models. OpenAI's privacy policy: https://openai.com/policies/privacy-policy
 - **Subscription management provider** — receives your anonymous ID and purchase information to check your subscription.
 - **Apple** — handles purchases and subscriptions under Apple's privacy policy.
 
