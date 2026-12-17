@@ -1,5 +1,5 @@
 ---
-title: Support — AI Lip Reader
+title: Support
 permalink: /support/
 ---
 

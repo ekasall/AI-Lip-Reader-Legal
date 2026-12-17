@@ -1,5 +1,5 @@
 ---
-title: Terms of Use — AI Lip Reader
+title: Terms of Use
 permalink: /terms/
 ---
 

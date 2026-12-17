@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy — AI Lip Reader
+title: Privacy Policy
 permalink: /privacy/
 ---
 
