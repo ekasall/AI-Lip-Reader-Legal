@@ -32,6 +32,8 @@ AI Lip Reader ("we", "our", or "the app") is operated by Kirpi Entertainment. Th
 
 **Technical data.** Our servers keep short technical logs and use security checks to make sure requests come from the genuine app. These contain no videos or reading text and are kept for up to 30 days.
 
+**Notifications.** If you allow notifications, we store your device's notification token and app language with your anonymous ID, only to tell you when a reading is ready. You can turn notifications off at any time in iOS Settings.
+
 **On your device only.** Video preview images and your settings stay on your phone and are not sent to us.
 
 **Support emails.** If you email us, we receive your email address and your message, and use them only to answer you.
@@ -50,7 +52,7 @@ These providers are bound by their own privacy and security commitments. We do n
 ## How Long We Keep Data
 
 - **Videos:** deleted after processing.
-- **Readings, translations and usage counts:** until you delete them or delete all your data.
+- **Readings, translations, usage counts and notification tokens:** until you delete them or delete all your data.
 - **Technical logs:** up to 30 days.
 
 ## Deleting Your Data
